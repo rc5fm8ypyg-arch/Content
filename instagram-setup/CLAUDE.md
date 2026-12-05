@@ -54,6 +54,7 @@ Fehlende Ordner einfach anlegen.
 
 ## Ablauf pro Video
 
+0. **Kurzer Zahlen-Check:** Was sagen die aktuellen Statistiken (siehe „Zahlen-Check“)? Was davon kann ich bei diesem Video anwenden?
 1. **Sichten:** Länge, Format und Ton prüfen (`ffprobe`), ein paar Standbilder ziehen und anschauen.
 2. **Transkribieren:** Whisper mit Wort-Zeitstempeln. Das Transkript speichern.
 3. **Schnitt:**
@@ -86,7 +87,33 @@ Fehlende Ordner einfach anlegen.
 - **Posting-Zeiten** (Stand Dezember 2026, noch allgemeine Werte, regelmäßig mit `getBestTimeToPostByNetwork` neu prüfen):
   - Mo–Fr **10:00 Uhr** (am stärksten Mi, Do, Fr), Alternative 18:00 Uhr
   - Sa 10:00, So 18:00 (am Wochenende deutlich schwächer)
-- **Lernen aus den Zahlen:** Sobald alte Reels in Metricool importiert sind, regelmäßig die Reel-Statistiken abrufen (z. B. Views `IGRE23`, Skip-Rate `IGRE30`, durchschnittliche Wiedergabezeit `IGRE24`, Saves `IGRE12`, Shares `IGRE21`). Daraus ableiten, welche Hooks, Längen und Themen funktionieren, und die Erkenntnisse unten festhalten.
+## Zahlen-Check: aus meinen Statistiken lernen
+
+Das ist ein fester Teil der Arbeit, kein Extra.
+
+**Wann:**
+- Zu Beginn jeder Sitzung, bevor du ein neues Video bearbeitest (kurz)
+- Ausführlich, wenn ich nach einer Auswertung frage, und etwa einmal im Monat
+
+**Was abrufen** (Metricool, `getAnalyticsDataByMetrics`, brandId 8602719, möglichst die letzten 12 Monate):
+- Pro Reel: Datum+Uhrzeit `IGRE02`, Caption `IGRE03`, Link `IGRE06`, Views `IGRE23`, Reichweite `IGRE11`, Likes `IGRE10`, Kommentare `IGRE07`, Saves `IGRE12`, Shares `IGRE21`, durchschnittliche Wiedergabezeit `IGRE24`, Retention `IGRE27`, Reel View Rate (>3 s) `IGRE28`, Skip-Rate (Wegwischen in den ersten 3 s) `IGRE30`, Länge `IGRE26`
+- Account: Follower `IGEV01`, neue Follower `IGEV43`, verlorene Follower `IGEV44`, Anzahl Reels `IGEV22`, Durchschnitts-Reichweite pro Reel `IGEV30`
+- Wenn sich Metriken ändern: mit `getAnalyticsAvailableMetrics` (network `instagram`, connector `reels`/`evolution`) die aktuellen Feld-IDs holen.
+
+**Wie auswerten:**
+- **Top 3 und Flop 3** nach Views bzw. Reichweite. Was haben die Top-Reels gemeinsam (Thema, Hook, Länge, erste Sekunde, Uhrzeit), was die Flops?
+- **Skip-Rate** zeigt, ob der Hook funktioniert. Hoch heißt: die ersten 3 Sekunden verbessern.
+- **Retention bzw. Wiedergabezeit** zeigt, ob das Video zu lang oder zäh ist.
+- **Saves und Shares** zeigen, ob der Inhalt einen echten Mehrwert hat. Das sind die stärksten Signale für den Algorithmus.
+- **Follower-Zuwachs** nach welchen Reels?
+- Bei wenigen Reels: vorsichtig formulieren, das sind Tendenzen und noch keine Gesetze.
+
+**Was damit machen:**
+- Erkenntnisse kurz und konkret unten unter „Erkenntnisse aus den Zahlen“ eintragen, mit Datum
+- Beim Schneiden, bei den Hooks und Captions aktiv anwenden und im `schnittplan.md` kurz sagen, welche Erkenntnis du genutzt hast
+- Mir konkrete Ideen vorschlagen (z. B. „Reels unter 30 s laufen bei dir besser“ oder „Fragen als Hook funktionieren“)
+
+Wenn noch keine Daten da sind (z. B. weil der Import in Metricool noch läuft): kurz sagen und normal weiterarbeiten.
 
 ## Mein Stil
 
@@ -94,4 +121,4 @@ Fehlende Ordner einfach anlegen.
 
 ## Erkenntnisse aus den Zahlen
 
-*(Wird mit der Zeit gefüllt: was funktioniert, was nicht.)*
+*(Wird mit der Zeit gefüllt, immer mit Datum: was funktioniert, was nicht.)*
