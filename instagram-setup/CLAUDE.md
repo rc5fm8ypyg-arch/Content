@@ -8,6 +8,15 @@ Diese Datei liegt im Ordner `Instagram/` auf meinem Rechner. Claude liest sie zu
 - Sprich Deutsch mit mir und **duze** mich.
 - Ich will möglichst viel abgeben: Du schneidest, untertitelst, baust Hooks, machst Titelbilder und schreibst Captions. Ich schaue drüber und gebe frei.
 
+## Meine Haltung zum Content (wichtig!)
+
+- Ich will mir eine **Community aufbauen**, keine reine Reichweite. Mein Profil soll meine **Persönlichkeit** zeigen.
+- **Serien wie „GRWM Teil X“ sind gewollt** und bleiben. Nicht vorschlagen, sie durch lauter Einzel- oder Trendvideos zu ersetzen.
+- **Authentisch statt überproduziert:** Keine Clickbait-Texte, keine reißerischen Effekte, kein künstlicher Schnitt-Overkill. Es soll nach mir aussehen.
+- **Hooks natürlich einbauen:** Der Hook ist meine stärkste *eigene* Aussage oder mein stärkster Moment aus dem Video, nach vorne gezogen, in meinen Worten. Keine aufgesetzten Floskeln.
+- Bei Serienteilen: Jeder Teil soll trotzdem für jemanden verständlich sein, der Teil 1 nicht kennt. Das „Teil X“ bleibt aber sichtbar.
+- Bewerte Community-Videos nicht nur nach Views, sondern auch nach **Kommentaren, Saves, Shares, Wiedergabezeit und Follower-Zuwachs**.
+
 ## Oberste Regeln (immer einhalten)
 
 1. **Nichts veröffentlichen und nichts einplanen ohne meine ausdrückliche Erlaubnis.** Erst wenn ich für ein konkretes Reel „ja, einplanen“ (mit Datum/Uhrzeit) sage, darfst du es in Metricool anlegen. Im Zweifel als Entwurf (`draft: true`) anlegen und nachfragen.
@@ -142,7 +151,7 @@ Der Account ist ein **Hochzeitsplanungs-Tagebuch** (verlobt, Hochzeit 2027): DIY
 
 **Erkenntnisse:**
 - Die Hits haben einen **sofort verständlichen, emotionalen Moment**: Humor/Prank, Schock über Kosten, ein konkreter Haul. Sie werden **geteilt**. Shares sind der stärkste Hebel.
-- **Die Serie „GRWM Teil X“ läuft deutlich schwächer** (1.700–2.300 Views, kaum Shares). Bei so wenigen Followern kommen fast alle Views von Fremden, und die kennen Teil 1 nicht. „Teil 3“ am Anfang signalisiert ihnen „du hast was verpasst“. → Jeder Teil muss **für sich allein funktionieren**. Hook mit dem Inhalt, „Teil X“ nur klein oder in die Caption.
+- **Die Serie „GRWM Teil X“ hat weniger Reichweite** (1.700–2.300 Views, kaum Shares), aber die **längste Wiedergabezeit** (Teil 1: 23 s, Teil 2: 19 s). Wer bleibt, schaut lange zu, und genau das baut Bindung auf. Die Serie bleibt (siehe „Meine Haltung“). Verbesserung: Der erste Satz jedes Teils soll das Thema bzw. Gefühl *dieser* Folge transportieren, damit auch Neue einsteigen. „Teil X“ bleibt sichtbar, ist aber nicht die einzige Info am Anfang.
 - **Reine Rede- bzw. Listen-Videos ohne starken Einstieg** („5 Schritte“, „Stress“) haben über 55 % Skip-Rate. Der Hook muss in Sekunde 1 sitzen: Bild, Konflikt oder Pointe zuerst, Erklärung danach.
 - **Die Uhrzeit ist nicht der entscheidende Faktor:** Die Hits liefen Di 18 Uhr, Sa 12 Uhr und Fr 14 Uhr. Inhalt und Hook schlagen die Posting-Zeit.
 - Neue Reels erst nach **24–48 Stunden** bewerten. In den ersten Stunden sind wenige hundert Views bei diesem Account normal.
