@@ -122,3 +122,27 @@ Wenn noch keine Daten da sind (z. B. weil der Import in Metricool noch läuft): 
 ## Erkenntnisse aus den Zahlen
 
 *(Wird mit der Zeit gefüllt, immer mit Datum: was funktioniert, was nicht.)*
+
+### Stand 08.12.2026 (10 Reels seit 14.11., ca. 93 Follower)
+
+Der Account ist ein **Hochzeitsplanungs-Tagebuch** (verlobt, Hochzeit 2027): DIY, ehrliche Einblicke, Humor.
+
+| Reel | Datum | Views | Shares | Saves | Skip-Rate (erste 3 s) |
+|---|---|---|---|---|---|
+| „Es klappt einfach nie“ (Prank/Trend) | 28.11. | **37.036** | 44 | 58 | **21,6 %** |
+| „Gemütliche Hochzeit … dann kam die Recherche“ (Kosten-Schock) | 18.11. | 12.138 | **155** | 9 | 31,0 % |
+| Erster IKEA-Besuch Hochzeitsdeko | 22.11. | 11.820 | 53 | **82** | 37,4 % |
+| GRWM Teil 2 („viel teurer als gedacht“) | 06.12. | 2.322 | 0 | 4 | 35,0 % |
+| Blumendeko-Hilfeschrei | 15.11. | 2.271 | 1 | 3 | 28,6 % |
+| Vorstellung „Hi, ich bin Anna“ | 14.11. | 2.010 | 0 | 3 | 39,7 % |
+| Preise-Spiel „Das üben wir nochmal“ | 01.12. | 1.987 | 3 | 0 | 37,0 % |
+| GRWM Teil 1 Vorbereitungen | 04.12. | 1.733 | 1 | 5 | 39,3 % |
+| Hochzeitsplanung starten (5 Schritte) | 16.11. | 970 | 0 | 3 | 59,2 % |
+| Selbstgemachter Stress | 25.11. | 701 | 12 | 1 | 55,1 % |
+
+**Erkenntnisse:**
+- Die Hits haben einen **sofort verständlichen, emotionalen Moment**: Humor/Prank, Schock über Kosten, ein konkreter Haul. Sie werden **geteilt**. Shares sind der stärkste Hebel.
+- **Die Serie „GRWM Teil X“ läuft deutlich schwächer** (1.700–2.300 Views, kaum Shares). Bei so wenigen Followern kommen fast alle Views von Fremden, und die kennen Teil 1 nicht. „Teil 3“ am Anfang signalisiert ihnen „du hast was verpasst“. → Jeder Teil muss **für sich allein funktionieren**. Hook mit dem Inhalt, „Teil X“ nur klein oder in die Caption.
+- **Reine Rede- bzw. Listen-Videos ohne starken Einstieg** („5 Schritte“, „Stress“) haben über 55 % Skip-Rate. Der Hook muss in Sekunde 1 sitzen: Bild, Konflikt oder Pointe zuerst, Erklärung danach.
+- **Die Uhrzeit ist nicht der entscheidende Faktor:** Die Hits liefen Di 18 Uhr, Sa 12 Uhr und Fr 14 Uhr. Inhalt und Hook schlagen die Posting-Zeit.
+- Neue Reels erst nach **24–48 Stunden** bewerten. In den ersten Stunden sind wenige hundert Views bei diesem Account normal.
