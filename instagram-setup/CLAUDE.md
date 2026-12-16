@@ -155,3 +155,11 @@ Der Account ist ein **Hochzeitsplanungs-Tagebuch** (verlobt, Hochzeit 2027): DIY
 - **Reine Rede- bzw. Listen-Videos ohne starken Einstieg** („5 Schritte“, „Stress“) haben über 55 % Skip-Rate. Der Hook muss in Sekunde 1 sitzen: Bild, Konflikt oder Pointe zuerst, Erklärung danach.
 - **Die Uhrzeit ist nicht der entscheidende Faktor:** Die Hits liefen Di 18 Uhr, Sa 12 Uhr und Fr 14 Uhr. Inhalt und Hook schlagen die Posting-Zeit.
 - Neue Reels erst nach **24–48 Stunden** bewerten. In den ersten Stunden sind wenige hundert Views bei diesem Account normal.
+
+### Stand 16.12.2026 (Analyse Content-Board + Metricool)
+
+- **Follower: 81 (4.12.) → 101 (15.12.)**, also +25 % in 11 Tagen, im Zeitraum der GRWM-Serie.
+- **Die GRWM-Serie verliert Reichweite:** T1 1.837 → T2 2.451 → T3 722 → T4 1.314 Views. Die Skip-Rate steigt von 36–40 % auf 47–51 %. Bei allen Teilen war im Board **kein Hook** eingetragen. Wer bleibt, schaut aber lange zu (17–23 s), und bei T3 haben die Erreichten überdurchschnittlich interagiert (4,3 % der Reichweite).
+- **Henry und Humor sind das stärkste Format:** Prank 38,5 k, Henry schätzt Preise mit der längsten Wiedergabezeit überhaupt (28 s), POV verlobt mit 13 Shares und 10 Kommentaren.
+- **Karussells erreichen fast nur Follower:** 116–373 Reichweite, 0–1 Saves, 0–1 Shares, 0 neue Follower, auch mit „Speicher dir das“. Ausnahme Community: Das Vorstellungs-Karussell bekam 15 Kommentare (Rekord). → Karussells für Persönliches und Fragen an die Community nutzen. Inhalte zum Speichern oder Teilen lieber als **B-Roll+Text-Reel** (wie IKEA: 87 Saves).
+- Kommentare sind generell niedrig (meist 0–13). Die meisten Kommentare gab es bei persönlichen, offenen Fragen.
