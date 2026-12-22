@@ -163,3 +163,10 @@ Der Account ist ein **Hochzeitsplanungs-Tagebuch** (verlobt, Hochzeit 2027): DIY
 - **Henry und Humor sind das stärkste Format:** Prank 38,5 k, Henry schätzt Preise mit der längsten Wiedergabezeit überhaupt (28 s), POV verlobt mit 13 Shares und 10 Kommentaren.
 - **Karussells erreichen fast nur Follower:** 116–373 Reichweite, 0–1 Saves, 0–1 Shares, 0 neue Follower, auch mit „Speicher dir das“. Ausnahme Community: Das Vorstellungs-Karussell bekam 15 Kommentare (Rekord). → Karussells für Persönliches und Fragen an die Community nutzen. Inhalte zum Speichern oder Teilen lieber als **B-Roll+Text-Reel** (wie IKEA: 87 Saves).
 - Kommentare sind generell niedrig (meist 0–13). Die meisten Kommentare gab es bei persönlichen, offenen Fragen.
+
+### Stand 22.12.2026 (Monatsrückblick Dezember)
+
+- **Neuer Rekord:** Das Paar-Reel vom 20.12. („Bei wem ist es auch so? 😂“, er entspannt, sie denkt zu viel nach) hat **54.136 Views und 1.714 Shares** in 2 Tagen, mehr als 10-mal so viele Shares wie jedes andere Reel. Bestätigt: **Alltagshumor als Paar zum Wiedererkennen** („Bei wem ist es auch so?“) ist dein stärkstes Format.
+- **Views ≠ Follower:** Trotz 54 k Views stieg die Followerzahl nur auf ca. 105 (Stand 21.12., Daten evtl. verzögert). Virale Reels bringen nicht automatisch Follower. Es braucht einen Grund zu folgen: ein klares Profil (Bio, angepinnte Reels, Highlights) und Serien, die neugierig machen.
+- **Dezember gesamt:** ca. 65.700 Reel-Views, Follower 81 → 105 (+30 %).
+- GRWM Teil 5 (DJ): 831 Views, Skip-Rate 54 %. Bestätigt das Muster: Serienteile haben treue Zuschauer, aber wenig neue Reichweite.
